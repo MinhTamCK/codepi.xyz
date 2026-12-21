@@ -1,0 +1,81 @@
+---
+title: "The Brain Got Cheap. Build the Body."
+date: 2026-12-21
+image: https://codepi.xyz/assets/img/the-brain-got-cheap-build-the-body.jpg
+comments: false
+---
+
+In one 24-hour stretch this week, a robot cooked dinner in a kitchen it had never seen, with tools it had never touched. Another lab showed a model trained on less than 100 hours of data walking into a new room and getting on with the job. Hours later, one of the most careful robotics people on X wrote: *"Intelligence may just not be the bottleneck for robotics."* A week earlier he had reported that everyone on an IEEE Humanoids panel agreed hardware was still the biggest bottleneck.
+
+I think he is right, and I think it matters more for people who build things than for people who train models. The brain is turning into a commodity that drops in price every quarter. The body is still slow, still expensive, and still the part that decides whether a robot does a job or a demo. If you are going to build hardware for the next five years, build for that.
+
+## Three measurements, one shape
+
+Three results came out within ten days. They came from different groups, measured different things, and could not be compared with each other. But two of them broke along the same line, and the third pointed to the same place.
+
+**One policy, two heights.** NVIDIA put a single policy on a Unitree G1 and had it tidy an apartment. It picked up 94 of 100 objects from a table and 78 from the floor. The brain didn't change between the two runs. The robot had to bend, reach and balance, and that alone cost it about one object in six.
+
+**Same models, different bodies.** RoboColosseum ran 33,215 trials of frontier models on five robots. The leader, GPT-6.2 Astra, averaged 37.4% across all five. Behind that average sits a cleaner split: on a small wheeled rover, the top three models finished almost every simple run. On robot arms, none of them finished half its runs, on any of the four arm setups. Same intelligence. Different body. Different result.
+
+The model still matters, and I don't want to hide that. Four days later the next model, GPT-6.3 Astra, took the Franka arm score in unseen rooms from 20% to 62%. That is a big jump. But look at what it bought: a whole new frontier model to get an arm to under two-thirds, on a task class where a rover was already close to done.
+
+**Robot brains lost to general brains.** RoboDeploy-0, the first benchmark built around real deployment conditions, found that the best score was 48%, from a general-purpose model. Nearly every model built specifically for robots failed to complete a single task. This one splits by model type, not by body, so I don't count it as proof. But it says the same thing from the other side: building a smarter robot-specific brain is not where the gains are right now.
+
+None of these is the final word. They are all early, and RoboDeploy-0 is self-published. What I find convincing is the pattern across them. Model upgrades still move the number. The body decides how far they have to move it, and on arms and on the floor that distance is still long.
+
+## "Hardware" is four bottlenecks, not one
+
+The usual sentence, "hardware is the bottleneck", hides most of what is going on. When I sort what people actually complained about this month, I get four different problems. They have different owners and different timelines.
+
+| Bottleneck | What blocks it | The number I'd watch |
+|---|---|---|
+| **Capability** | Hands and touch. Robots can plan the grasp but can't feel it. | Success rate on arms vs wheels, on the same model |
+| **Lifetime** | Wear. A teardown of the G1 found cables between joints rated for a few hundred thousand cycles. Industry wants millions. | Cycles and hours between failures |
+| **Volume** | Parts. Actuators are 66% of a G1's parts cost. Their magnets and gears come from a short list of suppliers. | Units shipped per year, not units ordered |
+| **Trust** | Proof. Nobody can show a buyer or an insurer what happens when a 70 kg robot falls next to a child. | A safety standard that exists |
+
+These four don't move together. A company can stamp out 10,000 actuators a year and still have each one die after a few hundred thousand cycles. A hand can pass every benchmark and still be uninsurable. When someone tells you the bottleneck is solved, ask which of the four they mean.
+
+## Open the actuator and there is another bottleneck inside
+
+The volume problem is the one I underestimated. One analyst called it a Russian doll, and it is a good picture.
+
+<figure style="margin:var(--s-4) 0;padding:20px 18px 14px;background:var(--bg-elev);border:1px solid var(--rule);border-radius:4px;overflow-x:auto;color:var(--text)"><svg viewBox="0 0 680 352" role="img" aria-label="Where the robot bottleneck sits, layer by layer. The model: getting cheaper every quarter. The body: on robot arms the top models finish under half their runs. The joint: actuators are 66 percent of a G1's parts cost. The magnet: China makes 94 percent of sintered rare-earth magnets. The machine: a one-million-a-year humanoid line needs 400 to 600 ultra-precision gear machines. The proof: no crash-test standard for robots exists yet." style="display:block;width:100%;min-width:560px;height:auto;font-family:var(--font-sans)"><text x="20" y="14" font-size="12" font-weight="600" style="fill:var(--text-muted)">Open each layer</text><text x="360" y="14" font-size="12" font-weight="600" style="fill:var(--text-muted)">What you find</text><rect x="20" y="30" width="200" height="40" rx="4" fill="none" stroke-width="1.3" stroke-dasharray="4 3" style="stroke:var(--text-muted)"/><text x="120" y="55" font-size="12.5" text-anchor="middle" style="fill:var(--text-muted)">the model</text><line x1="226" y1="51" x2="352" y2="51" stroke-width="1" stroke-dasharray="2 3" style="stroke:var(--text-muted)"/><text x="360" y="55" font-size="12" style="fill:var(--text-muted)">getting cheaper every quarter</text><rect x="44" y="80" width="200" height="40" rx="4" fill="none" stroke-width="1.3" style="stroke:var(--text-muted)"/><text x="144" y="105" font-size="12.5" text-anchor="middle" style="fill:var(--text)">the body</text><line x1="250" y1="101" x2="352" y2="101" stroke-width="1" stroke-dasharray="2 3" style="stroke:var(--text-muted)"/><text x="360" y="105" font-size="12" style="fill:var(--text)">arms: top models finish under half</text><rect x="68" y="130" width="200" height="40" rx="4" fill="currentColor" fill-opacity=".10" stroke="currentColor" stroke-width="1.3" style="color:#3a8cab"/><text x="168" y="155" font-size="12.5" text-anchor="middle" style="fill:var(--text)">the joint</text><line x1="274" y1="151" x2="352" y2="151" stroke-width="1" stroke-dasharray="2 3" style="stroke:var(--text-muted)"/><text x="360" y="155" font-size="12" style="fill:var(--text)">actuators = 66% of a G1's parts cost</text><rect x="92" y="180" width="200" height="40" rx="4" fill="currentColor" fill-opacity=".14" stroke="currentColor" stroke-width="1.3" style="color:#3a8cab"/><text x="192" y="205" font-size="12.5" text-anchor="middle" style="fill:var(--text)">the magnet</text><line x1="298" y1="201" x2="352" y2="201" stroke-width="1" stroke-dasharray="2 3" style="stroke:var(--text-muted)"/><text x="360" y="205" font-size="12" style="fill:var(--text)">94% of sintered rare-earth magnets: China</text><rect x="116" y="230" width="200" height="40" rx="4" fill="currentColor" fill-opacity=".18" stroke="currentColor" stroke-width="1.3" style="color:#3a8cab"/><text x="216" y="255" font-size="12.5" text-anchor="middle" style="fill:var(--text)">the machine</text><line x1="322" y1="251" x2="352" y2="251" stroke-width="1" stroke-dasharray="2 3" style="stroke:var(--text-muted)"/><text x="360" y="255" font-size="12" style="fill:var(--text)">400–600 gear grinders per 1M robots a year</text><rect x="140" y="280" width="200" height="40" rx="4" fill="currentColor" fill-opacity=".14" stroke="currentColor" stroke-width="1.9" style="color:var(--accent)"/><text x="240" y="305" font-size="12.5" text-anchor="middle" font-weight="600" style="fill:var(--text)">the proof</text><line x1="346" y1="301" x2="352" y2="301" stroke-width="1" stroke-dasharray="2 3" style="stroke:var(--accent)"/><text x="360" y="305" font-size="12" style="fill:var(--accent)">no crash-test standard yet</text><text x="340" y="344" font-size="11" text-anchor="middle" style="fill:var(--text-muted)">every layer you solve hands the problem to the one beneath it</text></svg><figcaption style="font-family:var(--font-sans);font-size:.78rem;line-height:1.55;color:var(--text-muted);margin-top:12px;padding-top:10px;border-top:1px solid var(--rule)">The model is the only layer getting cheaper on its own. Everything below it is metal, machines and paperwork, and none of those move at software speed.</figcaption></figure>
+
+Actuators set the price of a humanoid. They are 66% of a G1's parts and close to half of an Optimus-class parts list. Their price is falling fast: one Chinese maker's cost per joint went from $433 in 2023 to $202 in 2025. But inside each joint is a rare-earth magnet, and China makes 94% of the sintered ones. Inside each gearbox is a precision gear, cut on machines from a handful of old makers that take years to add capacity. One estimate puts a million-a-year humanoid line at 400 to 600 of those machines. The US imported 44 new gear grinders in all of 2025.
+
+You can't fix that with a better model, and you can't fix it in a year with money either. A frontier-lab robotics lead put it bluntly: "Shenzhen in America" is fanciful, because Shenzhen is not a factory. It is component suppliers, tooling shops, precision machining and engineers with decades of practice, all within driving distance.
+
+## The people who say hardware is solved are answering a different question
+
+There is a loud counter-view, and I don't want to skip it. A robotics founder wrote this month that hardware is no longer the bottleneck: humanoids walk, fold laundry and carry 40 kg for two hours. A post saying "we've had sufficient hardware since the 1990s, it's mostly software" got 7,400 likes.
+
+I think both camps are right, about different things. Hardware is good enough for a **demo**. It is not yet good enough for a **deployment**. The gap between the two is reliability, and reliability has a brutal price curve. Waymo's co-CEO put it as: the demo is at most 1% of the work, and every extra "nine" of reliability costs about ten times more. Going from 99% to 99.9% is not a polish step. It is a new product.
+
+The founder's own answer to "why aren't robots next to people yet" proves the point. His answer is trust: nobody can prove they are safe when they fall. That is a hardware problem too, just one measured in crash tests instead of torque.
+
+## Where it shifts next
+
+If the bottleneck is the body, I expect the next two years of hardware to look less like a race for capability and more like the PC industry in the 1990s.
+
+**Trading ambition for uptime.** Unitree is pushing wheels instead of legs. Korea's WIRobotics introduced a wheeled humanoid with gravity compensation that holds its pose with the power off. Walking on two legs is impressive. Rolling is what keeps working on a factory floor.
+
+**Opening the expensive parts.** An open-source actuator design (ROMOMO, 30–160 N·m, strong enough to tow a three-tonne car) went public this week. Unitree opened its robot-skill framework. When the costliest component becomes something anyone can copy and improve, the price falls the way it did for drones.
+
+**Selling reliability as the spec.** A new robot hand was launched with 1 million operating cycles and 5,000 hours between failures in the headline, before the degrees of freedom. That is the right order. An ex-NVIDIA engineer starting a humanoid company described the goal as a computer you never suspect: when the program crashes, you look for the bug in your code, not in the CPU. Robots are not there. The company that gets there sells the standard platform everyone else trains on.
+
+**Data from the field, not the lab.** Coding agents in simulation now produce better training data than human teleoperators, even for dexterous tasks. Sim is closing the data gap. What sim can't give you is hours on real hardware in real places, and that only comes from units deployed and reporting back. That loop is also why scale in manufacturing compounds: cheaper hardware, more deployments, more data, better systems.
+
+Money hasn't fully caught up with this. This week a London humanoid startup raised a record $152M Series A at $1.35B, and Boston Dynamics talked about 25,000 Atlas units, with no date attached. Both bets are priced on the model and on unit counts. Neither tells you how many cycles a joint survives. The first real check I can see is Singapore's plan to put more than 50 robots to work in one district from early 2027. It has a count, a place and a date. Watch how many are still working in month six.
+
+## What I take from it
+
+**Stop waiting for a smarter brain.** If your hardware idea needs the next model to work, it is a bet on someone else's roadmap. The brain is getting cheaper without you. Build the part that isn't.
+
+**Design for cycles, not for the video.** Every joint, hinge, clip and cable has a life. Write the number down, test it, and put it in the spec before the features. The market is starting to ask for it first.
+
+**Treat open designs as the floor, not the competition.** Open actuators and open skill libraries will keep dropping the cost of the basic parts. Value moves to whatever you add on top that keeps running and that someone will trust next to their kids.
+
+For ten years the joke was that hardware is hard. The joke is out of date. Hardware is now the only part that is still hard, and that is exactly why it is worth building.
+
+*Sources: [Physical Intelligence π₁ cooks in an unseen kitchen](https://x.com/Rainmaker1973/status/2133468488341590051) · [Markov Robotics M1 Preview](https://x.com/markovrobotics/status/2133652271082967119) · [Chris Paxton, "Intelligence may just not be the bottleneck"](https://x.com/chris_j_paxton/status/2133674549967233063) · [Chris Paxton on the IEEE Humanoids panel](https://x.com/chris_j_paxton/status/2131055218536099869) · [Chris Paxton on coding agents vs teleoperators](https://x.com/chris_j_paxton/status/2134051553548132499) · [NVIDIA's one-policy G1 apartment test](https://x.com/lukas_m_ziegler/status/2134234581951811777) · [RoboColosseum, 33,215 trials](https://x.com/RoboColosseum/status/2131414152585642470) · [RoboColosseum, rover vs arms](https://x.com/RoboColosseum/status/2131414168695890430) · [RoboColosseum, GPT-6.3 Astra on Franka](https://x.com/RoboColosseum/status/2132864811751047595) · [RoboDeploy-0](https://x.com/MidcenturyAI/status/2132506011764138116) · [Michelle Sun (Core Matter) on the actuator supply chain](https://x.com/michellelsun/status/2130301381840179653) · [Notes from a dinner with a frontier-lab robotics lead](https://x.com/howdymary/status/2123502773190967317) · [Tristan Lecourtois, "the next bottleneck is trust"](https://x.com/tristanlecourt/status/2132080108760354843) · ["Sufficient hardware since the 1990s"](https://x.com/BurnZeZ/status/2122749710066692511) · [Michelle Sun's physical AI reading list: Dolgov on nines, Munro's G1 teardown](https://x.com/michellelsun/status/2130338827424383370) · [Kexin Shi on demos vs reliability](https://x.com/teenhaci/status/2130761937822863598) · [Irvin on tactile and force sensing](https://x.com/irvinxyz/status/2133718158234079585) · [Unitree, wheels over legs](https://x.com/Ronald_vanLoon/status/2133236504990273758) · [WIRobotics ALLEX-02](https://x.com/roboticomarket/status/2132793054335766944) · [Open-source ROMOMO actuators](https://x.com/clankrmedia/status/2134325837017042991) · [Hyperhands F1](https://x.com/techniahqrobot/status/2130698971488161908) · [Darrell Dai on reliable humanoid hardware](https://x.com/darrell_dai/status/2133258809204425069) · [Humanoid's $152M Series A](https://x.com/Ronald_vanLoon/status/2134232049649123403) · [Boston Dynamics and 25,000 Atlas](https://x.com/Ronald_vanLoon/status/2134141678483054622) · [Singapore's Punggol robot fleet (CNBC)](https://x.com/CNBC/status/2134499047071162776)*
