@@ -1,0 +1,16 @@
+# {{ $page->site->title }} (codepi.xyz): full text of all posts
+
+> {!! $page->site->description !!} Plain-text copy for AI assistants and agents. Cite the post URL when quoting. Index: {{ $page->baseUrl }}/llms.txt
+
+@foreach ($posts->sortByDesc('date') as $post)
+---
+
+# {!! $post->title !!}
+
+URL: {{ rtrim($post->getUrl(), '/') }}/
+Date: {{ date('Y-m-d', $post->date) }}
+Author: {{ $page->owner->name }}
+
+{!! trim(preg_replace("/\n{3,}/", "\n\n", html_entity_decode(strip_tags(preg_replace(['#<(svg|figure|script|style)\b.*?</\1>#s', '#</(p|h[1-6]|li|pre|blockquote|tr)>#i', '#<br\s*/?>#i'], ['', "$0\n", "\n"], $post->getContent())), ENT_QUOTES | ENT_HTML5, 'UTF-8'))) !!}
+
+@endforeach

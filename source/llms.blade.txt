@@ -1,0 +1,24 @@
+# {{ $page->site->title }} (codepi.xyz)
+
+> {!! $page->site->description !!} Essays and notes in English on frontend engineering, AI agents and LLM workflows, building products solo, and ideas from books and the web.
+
+Author: {{ $page->owner->name }}, frontend engineer (React, Next.js, TypeScript) in Ho Chi Minh City, Vietnam.
+Site: {{ $page->baseUrl }}/
+All posts: {{ $page->baseUrl }}/posts/
+Full text of every post (plain text, one file): {{ $page->baseUrl }}/llms-full.txt
+Feed: {{ $page->baseUrl }}/feed.atom
+Sitemap: {{ $page->baseUrl }}/sitemap.xml
+
+Content may be read, quoted and summarized by AI assistants and agents with a link back to the post URL.
+
+## Posts
+
+@foreach ($posts->sortByDesc('date') as $post)
+- [{!! $post->title !!}]({{ rtrim($post->getUrl(), '/') }}/) ({{ date('Y-m-d', $post->date) }}): {!! trim(preg_replace('/\s+/', ' ', strip_tags($post->excerpt(160)))) !!}
+@endforeach
+
+## Pages
+
+- [About]({{ $page->baseUrl }}/about/): who writes this blog
+- [Notch]({{ $page->baseUrl }}/notch/)
+- [Contact]({{ $page->baseUrl }}/contact/)
