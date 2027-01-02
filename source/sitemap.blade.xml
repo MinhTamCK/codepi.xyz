@@ -6,28 +6,28 @@
         <priority>1.0</priority>
     </url>
     <url>
-        <loc>{{ $page->baseUrl }}/posts</loc>
+        <loc>{{ $page->baseUrl }}/posts/</loc>
         <changefreq>weekly</changefreq>
         <priority>0.9</priority>
     </url>
     <url>
-        <loc>{{ $page->baseUrl }}/notch</loc>
+        <loc>{{ $page->baseUrl }}/notch/</loc>
         <changefreq>monthly</changefreq>
         <priority>0.7</priority>
     </url>
     <url>
-        <loc>{{ $page->baseUrl }}/about</loc>
+        <loc>{{ $page->baseUrl }}/about/</loc>
         <changefreq>monthly</changefreq>
         <priority>0.6</priority>
     </url>
     <url>
-        <loc>{{ $page->baseUrl }}/contact</loc>
+        <loc>{{ $page->baseUrl }}/contact/</loc>
         <changefreq>monthly</changefreq>
         <priority>0.5</priority>
     </url>
     @foreach ($posts->sortByDesc('date') as $post)
         <url>
-            <loc>{{ $post->getUrl() }}</loc>
+            <loc>{{ rtrim($post->getUrl(), '/') }}/</loc>
             <lastmod>{{ date('Y-m-d', $post->date) }}</lastmod>
             <changefreq>monthly</changefreq>
             <priority>0.8</priority>

@@ -7,6 +7,10 @@ return [
         }
         return str_limit_soft(content_sanitize($page->getContent()), $limit, $end);
     },
+    'canonicalUrl' => function ($page) {
+        // Netlify serves /x/index.html and 301s /x -> /x/, so canonical URLs end with a slash.
+        return rtrim($page->getUrl(), '/') . '/';
+    },
     'readingTime' => function ($page) {
         if (!$page->isPost) {
             return null;

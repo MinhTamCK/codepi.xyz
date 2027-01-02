@@ -6,7 +6,7 @@
     $pageTitle = $page->title ?: $page->site->title;
     $twitterHandle = '@' . basename($page->links->twitter);
 @endphp
-<link rel="canonical" href="{{ $page->getUrl() }}">
+<link rel="canonical" href="{{ $page->canonicalUrl() }}">
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <meta name="author" content="{{ $page->owner->name }}">
 <meta name="description" content="{{ $description }}">
@@ -24,7 +24,7 @@
 <meta property="og:image" content="{{ $shareImage }}">
 <meta property="og:type" content="{{ $page->isPost ? 'article' : 'website' }}">
 <meta property="og:site_name" content="{{ $page->site->title }}">
-<meta property="og:url" content="{{ $page->getUrl() }}">
+<meta property="og:url" content="{{ $page->canonicalUrl() }}">
 <meta property="og:locale" content="{{ $page->lang() === 'vi' ? 'vi_VN' : 'en_US' }}">
 
 @if ($page->isPost)

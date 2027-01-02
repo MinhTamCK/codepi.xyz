@@ -30,8 +30,8 @@
     if ($page->isPost) {
         $graph[] = [
             '@type' => 'BlogPosting',
-            '@id' => $page->getUrl() . '#article',
-            'mainEntityOfPage' => ['@id' => $page->getUrl()],
+            '@id' => $page->canonicalUrl() . '#article',
+            'mainEntityOfPage' => ['@id' => $page->canonicalUrl()],
             'headline' => $page->title,
             'description' => $description,
             'image' => $shareImage,
@@ -41,7 +41,7 @@
             'publisher' => ['@id' => $baseUrl . '/#person'],
             'inLanguage' => $page->lang() === 'vi' ? 'vi-VN' : 'en-US',
             'keywords' => implode(', ', is_object($page->tags) ? $page->tags->all() : ($page->tags ?: [])),
-            'url' => $page->getUrl(),
+            'url' => $page->canonicalUrl(),
         ];
 
         $graph[] = [
@@ -49,7 +49,7 @@
             'itemListElement' => [
                 ['@type' => 'ListItem', 'position' => 1, 'name' => 'Home', 'item' => $baseUrl],
                 ['@type' => 'ListItem', 'position' => 2, 'name' => 'Posts', 'item' => $baseUrl . '/posts'],
-                ['@type' => 'ListItem', 'position' => 3, 'name' => $page->title, 'item' => $page->getUrl()],
+                ['@type' => 'ListItem', 'position' => 3, 'name' => $page->title, 'item' => $page->canonicalUrl()],
             ],
         ];
     }
