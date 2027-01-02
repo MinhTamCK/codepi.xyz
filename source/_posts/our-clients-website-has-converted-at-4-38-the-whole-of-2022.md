@@ -1,7 +1,7 @@
 ---
 title: Our client's website has converted at 4.38% the whole of 2022
 date: 2022-09-19
-image: https://pbs.twimg.com/media/Fco9wamXgAMiDq4?format=png&name=900x900
+image: https://codepi.xyz/assets/img/our-clients-website-has-converted-at-4-38-the-whole-of-2022.jpg
 comments: false
 ---
 With over 6,800+ purchases. 

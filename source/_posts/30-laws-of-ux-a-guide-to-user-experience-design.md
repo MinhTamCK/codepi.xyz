@@ -2,7 +2,7 @@
 title: "30 Laws of UX — A Guide to User Experience Design"
 date: 2026-05-01
 tags: []
-image: https://lawsofux.com/home/social.en.png
+image: https://codepi.xyz/assets/img/30-laws-of-ux-a-guide-to-user-experience-design.jpg
 comments: false
 ---
 ## Introduction

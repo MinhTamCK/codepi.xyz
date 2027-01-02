@@ -1,7 +1,7 @@
 ---
 title: Can a web server provide real-time updates?
 date: 2022-12-29
-image: https://pbs.twimg.com/media/FlFEnvpaMAUncs6?format=jpg&name=4096x4096
+image: https://codepi.xyz/assets/img/can-a-web-server-provide-real-time-updates.jpg
 comments: true
 ---
 An HTTP server cannot automatically initiate a connection to a browser. As a result, the web browser is the initiator. What should we do next to get real-time updates from the HTTP server

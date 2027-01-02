@@ -1,7 +1,7 @@
 ---
 title: Dynamic metadata in nextjs
 date: 2024-06-27
-image: https://nextjs.org/api/docs-og?title=Functions:%20generateMetadata
+
 comments: false
 ---
 ```

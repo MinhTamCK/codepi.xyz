@@ -1,7 +1,7 @@
 ---
 title: Is Frontend Dead? The Evolution You Can't Ignore
 date: 2025-11-24
-image: https://media.daily.dev/image/upload/s--qWpsjIzH--/f_auto/v1763643150/posts/XUpTIRT4J?_a=BAMAK+ZW0
+image: https://codepi.xyz/assets/img/is-frontend-dead-the-evolution-you-cant-ignore.jpg
 comments: false
 ---
 # **Is Frontend Dead? The Evolution You Can't Ignore**

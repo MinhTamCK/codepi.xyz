@@ -2,7 +2,7 @@
 title: '20 key takeaways from "The Almanack of Naval Ravikant: A Guide to Wealth
   and Happiness"'
 date: 2025-06-28
-image: https://www.1hourguide.co.za/wp-content/uploads/2024/04/The-Almanack-of-Naval-Ravikant.jpg
+image: https://codepi.xyz/assets/img/20-key-takeaways-from-the-almanack-of-naval-ravikant-a-guide-to-wealth-and-happiness.jpg
 comments: false
 ---
 ## **Part 1: Wealth**

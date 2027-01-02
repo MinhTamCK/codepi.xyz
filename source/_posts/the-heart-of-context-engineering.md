@@ -1,7 +1,7 @@
 ---
 title: The Heart of Context Engineering
 date: 2025-08-08
-image: https://ton.x.com/i/ton/data/grok-attachment/1953755769117323267
+
 comments: false
 ---
 🧠 **AI Agent’s Memory: The Heart of Context Engineering**

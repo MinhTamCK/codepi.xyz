@@ -2,7 +2,7 @@
 title: Loading an image without causing a layout shift
 date: 2022-12-21
 tags: []
-image: https://web-dev.imgix.net/image/RYmV5NPuMZRoF3PVwIXTUpdYeQ23/xv75zUKa4jUR2xGMZ7Xb.jpg
+
 comments: false
 ---
 Loading an image without causing a [layout shift](https://web.dev/cls/), correctly maintaining the aspect ratio, and not degrading initial page load performance due to image size/weight was difficult to implement with support across all major browsers. This led to developers either ignoring the issues, or the frameworks writing component abstractions that produced code like:

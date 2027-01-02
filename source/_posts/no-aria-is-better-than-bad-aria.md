@@ -1,7 +1,7 @@
 ---
 title: No ARIA is better than Bad ARIA
 date: 2023-01-16
-image: https://www.w3.org/WAI/content-images/wai-aria-practices/img/read-this-first.svg
+
 comments: true
 ---
 ## No ARIA is better than Bad ARIA

@@ -3,7 +3,7 @@ title: Rome wasn't built in a day
 date: 2023-06-07
 tags:
   - web3
-image: https://ipfs-2.thirdwebcdn.com/ipfs/QmfEM9E4wJQNStT8ezZRfU1m8Q3KNiPvUc5TPmLnkLi4A5/rome.jpeg
+
 comments: false
 ---
 I have just explored how to use web3 technology.

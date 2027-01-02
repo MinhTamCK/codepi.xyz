@@ -1,7 +1,7 @@
 ---
 title: "The 8-Hour Workday: A Brief History and an Uncertain Future"
 date: 2026-05-06
-image: https://live-production.wcms.abc-cdn.net.au/29d1b424001f7ce92376d5b220caefe9?impolicy=wcms_crop_resize&cropH=2560&cropW=4551&xPos=224&yPos=0&width=862&height=485
+image: https://codepi.xyz/assets/img/the-8-hour-workday-a-brief-history-and-an-uncertain-future.jpg
 comments: false
 ---
 *How we got the 40-hour workweek — and what AI might do to it*

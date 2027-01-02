@@ -1,7 +1,7 @@
 ---
 title: "The 25-year internet bet and lessons for the AI debate today"
 date: 2026-05-14
-image: https://static.bbw.vn/img/bbw/455735117-1050x700.webp
+image: https://codepi.xyz/assets/img/the-25-year-internet-bet-and-lessons-for-todays-ai-debate.jpg
 comments: false
 ---
 ## A $1,000 bet in 1995

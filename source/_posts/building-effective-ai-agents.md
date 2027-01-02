@@ -1,7 +1,7 @@
 ---
 title: Building Effective AI Agents
 date: 2025-06-14
-image: https://media.licdn.com/dms/image/v2/D4D12AQEDJxJtZY3Jig/article-cover_image-shrink_720_1280/article-cover_image-shrink_720_1280/0/1734363762906?e=2147483647&v=beta&t=Rz61h7R5XdTgPHP6R5RBvRP35AGIpgHx75WvWwp8VQo
+image: https://codepi.xyz/assets/img/building-effective-ai-agents.jpg
 comments: false
 ---
 ## Main Summary

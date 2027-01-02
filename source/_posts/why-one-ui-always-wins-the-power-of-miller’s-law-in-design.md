@@ -1,7 +1,7 @@
 ---
 title: "Why One UI Always Wins: The Power of Miller’s Law in Design"
 date: 2025-07-16
-image: https://pbs.twimg.com/media/Gv6DLSOa4AI-9wF?format=jpg&name=large
+image: https://codepi.xyz/assets/img/why-one-ui-always-wins-the-power-of-miller-s-law-in-design.jpg
 comments: false
 ---
 # Why One UI Always Wins: The Power of Miller’s Law in Product Design

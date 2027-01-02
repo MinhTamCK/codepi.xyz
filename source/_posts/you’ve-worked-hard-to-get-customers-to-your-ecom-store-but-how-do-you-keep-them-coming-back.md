@@ -2,7 +2,7 @@
 title: You’ve worked hard to get customers to your eCom store...  But how do you
   keep them coming back?
 date: 2023-02-25
-image: https://accgroup.vn/wp-content/uploads/2022/09/come-back-la-gi.jpeg
+image: https://codepi.xyz/assets/img/you-ve-worked-hard-to-get-customers-to-your-ecom-store-but-how-do-you-keep-them-coming-back.jpg
 comments: false
 ---
 Here are 8 strategies to maximize customer retention and increase your profits:

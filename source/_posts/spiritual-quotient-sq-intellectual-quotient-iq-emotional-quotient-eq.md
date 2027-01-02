@@ -3,7 +3,7 @@ title: Spiritual Quotient (SQ) = Intellectual Quotient (IQ) + Emotional Quotient
 date: 2023-11-12
 tags:
   - Spiritual Quotient
-image: https://s3-ap-south-1.amazonaws.com/soulveda-media-prod/wp-content/uploads/2021/03/19125724/Spiritual-Quotient-The-key-to-a-life-of-purpose.jpg
+image: https://codepi.xyz/assets/img/spiritual-quotient-sq-intellectual-quotient-iq-emotional-quotient-eq.jpg
 comments: false
 ---
 There is growing need to be aware about Spiritual Quotient (SQ) to enhance our efficiency multi fold and cope up with the fast paced, complex and ever-changing business environment we are witnessing. We all are quite familiar with Intellectual Quotient (IQ) and Emotional Quotient (EQ) but not so with Spiritual Quotient (SQ). Lets try to understand a little...

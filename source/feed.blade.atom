@@ -11,7 +11,7 @@
     @foreach ($posts->take(20) as $post)
         <entry>
             <id>{{ rtrim($post->getUrl(), '/') }}/</id>
-            <link type="text/html" rel="alternate" href="{{ rtrim($post->getUrl(), '/') }}/" />
+            <link type="text/html" rel="alternate" href="{{ rtrim($post->getUrl(), '/') }}/?utm_source=rss&amp;utm_medium=feed" />
             <title>{{ $post->title }}</title>
             <published>{{ date(DATE_ATOM, $post->date) }}</published>
             <updated>{{ date(DATE_ATOM, $post->date) }}</updated>

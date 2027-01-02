@@ -4,7 +4,7 @@ date: 2022-03-13
 tags:
   - reactjs
   - typescript
-image: https://phonghopamway.com.vn/tools-la-gi/imager_1_97282_700.jpg
+
 comments: true
 ---
 1. [Framer motion, easy React component animations](https://www.framer.com/docs)

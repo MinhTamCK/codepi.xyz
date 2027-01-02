@@ -3,7 +3,7 @@ title: Rendering on the Web
 date: 2022-03-23
 tags:
   - performance
-image: https://developers.google.com/web/updates/images/2019/02/rendering-on-the-web/infographic.png
+
 comments: true
 ---
 ## Terminology

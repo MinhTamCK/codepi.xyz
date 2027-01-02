@@ -1,7 +1,7 @@
 ---
 title: Why Language Models Hallucinate
 date: 2025-09-07
-image: https://pbs.twimg.com/media/G0MauYuaEAA7NdK?format=jpg&name=medium
+image: https://codepi.xyz/assets/img/why-language-models-hallucinate.jpg
 comments: false
 ---
 

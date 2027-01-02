@@ -1,7 +1,7 @@
 ---
 title: "Context Engineering — File Structure and Dynamic Loading for AI Assistants"
 date: 2026-05-11
-image: https://miro.medium.com/0*oKit6Sienv1aiOqh.png
+image: https://codepi.xyz/assets/img/context-engineering-file-structure-and-dynamic-loading.jpg
 comments: false
 ---
 ## Introduction

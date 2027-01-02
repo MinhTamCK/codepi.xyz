@@ -1,7 +1,7 @@
 ---
 title: 6 Quotes You Need To Read
 date: 2023-08-11
-image: https://pbs.twimg.com/media/F2v12YjbgAA-7gf?format=jpg&name=900x900
+image: https://codepi.xyz/assets/img/6-quotes-you-need-to-read.jpg
 comments: false
 ---
 * Every day is a gift-even if

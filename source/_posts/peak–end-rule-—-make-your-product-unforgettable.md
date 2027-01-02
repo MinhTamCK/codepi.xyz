@@ -1,7 +1,7 @@
 ---
 title: Peak–End Rule — Make your product unforgettable
 date: 2025-08-10
-image: https://pbs.twimg.com/media/Gx6zNJzaoAAsxq0?format=jpg&name=medium
+image: https://codepi.xyz/assets/img/peak-end-rule---make-your-product-unforgettable.jpg
 comments: false
 ---
 **Big idea:** users don’t remember every screen. They remember **the most intense moment (peak)** and **how it ends**. Nail those two and people will love your product — even if the middle is ordinary.

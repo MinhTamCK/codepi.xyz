@@ -1,6 +1,6 @@
 @php
     $baseUrl = $page->baseUrl;
-    $defaultImage = media($page->site->image);
+    $defaultImage = 'https://codepi.xyz/assets/img/' . $page->site->image;
     $shareImage = safe_image($page->image, $defaultImage);
     $description = meta_description($page->excerpt() ?: $page->site->description);
 

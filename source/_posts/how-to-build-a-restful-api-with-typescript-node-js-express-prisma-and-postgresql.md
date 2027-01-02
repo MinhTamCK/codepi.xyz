@@ -7,7 +7,7 @@ tags:
   - Express
   - Prisma
   - PostgreSQL
-image: https://i.ibb.co/tH5CRpT/modern-backend-2.png
+image: https://codepi.xyz/assets/img/how-to-build-a-restful-api-with-typescript-node-js-express-prisma-and-postgresql.jpg
 comments: true
 ---
 ### **Prerequisites**

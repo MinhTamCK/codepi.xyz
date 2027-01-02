@@ -3,7 +3,7 @@ title: Layoff And What Should Do?
 date: 2023-01-28
 tags:
   - layoff
-image: https://bl-i.thgim.com/public/incoming/ykozxr/article66120479.ece/alternates/FREE_1200/PO13_Layoff.jpg
+image: https://codepi.xyz/assets/img/layoff-and-what-should-do.jpg
 comments: false
 ---
 Employees laid off by Amazon ~ 18000

@@ -4,7 +4,7 @@ date: 2022-04-04
 tags:
   - nextjs
   - performance
-image: https://149351115.v2.pressablecdn.com/wp-content/uploads/2022/03/280322-Stack-Overflow-Best-practices-to-increase-the-speed-for-next.js-2048x1075.jpg
+
 comments: false
 ---
 Next.js is powerful yet simple framework, though developers still struggle to increase the speed of their applications. Here's how you can make those apps faster.

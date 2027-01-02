@@ -1,7 +1,7 @@
 ---
 title: "Next.js: Structuring Your Large-Scale Project"
 date: 2024-08-21
-image: https://res.cloudinary.com/daily-now/image/upload/s--ClrlWFm6--/f_auto/v1722579218/posts/GaZxO2biI
+image: https://codepi.xyz/assets/img/next-js-structuring-your-large-scale-project.jpg
 comments: false
 ---
 <pre><code>my-nextjs-project/

@@ -5,7 +5,7 @@ tags:
   - test
   - e2e
   - web apps
-image: https://playwright.dev/img/logos/Browsers.png
+image: https://codepi.xyz/assets/img/end-to-end-testing-with-playwright.jpg
 comments: false
 ---
 Why choose Playwright?

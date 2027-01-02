@@ -6,7 +6,7 @@ return [
     'site' => [
         'title' => 'Tam Blog',
         'description' => 'Notes on frontend, AI agents, and ideas worth keeping — by Tam Nguyen, a developer in Ho Chi Minh City.',
-        'image' => 'default-share.png',
+        'image' => 'default-share.jpg',
     ],
     'owner' => [
         'name' => 'Tam Nguyen',

@@ -3,7 +3,7 @@ title: How https works ?
 date: 2022-09-26
 tags:
   - web
-image: https://s.cystack.net/resource/home/content/02153712/HTTPS_icon.png
+image: https://codepi.xyz/assets/img/how-https-works.jpg
 comments: false
 ---
 # Episodes

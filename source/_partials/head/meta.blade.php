@@ -1,5 +1,5 @@
 @php
-    $defaultImage = media($page->site->image);
+    $defaultImage = 'https://codepi.xyz/assets/img/' . $page->site->image;
     $shareImage = safe_image($page->image, $defaultImage);
     $hasOwnImage = $page->image && strpos($page->image, 'data:') !== 0;
     $description = meta_description($page->description ?: $page->excerpt() ?: $page->site->description);

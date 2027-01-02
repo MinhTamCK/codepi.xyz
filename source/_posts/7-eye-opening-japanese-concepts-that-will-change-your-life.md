@@ -1,7 +1,7 @@
 ---
 title: 7 Eye-opening Japanese Concepts That Will Change Your Life
 date: 2023-08-11
-image: https://pbs.twimg.com/media/F3JqVywWwAAYo_w?format=jpg&name=900x900
+image: https://codepi.xyz/assets/img/7-eye-opening-japanese-concepts-that-will-change-your-life.jpg
 comments: false
 ---
 1. Ikigai

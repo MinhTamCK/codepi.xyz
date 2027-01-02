@@ -4,7 +4,7 @@ title: "React tip: useReducer is a better useState, and it's easier to adopt
 date: 2022-12-20
 tags:
   - reactjs
-image: https://i.ibb.co/xGNfr8y/image.png
+image: https://codepi.xyz/assets/img/react-tip-usereducer-is-a-better-usestate-and-its-easier-to-adopt-than-you-may-think.jpg
 comments: false
 ---
 In the React hooks [docs](https://reactjs.org/docs/hooks-reference.html#usereducer), it’s noted like this:

@@ -3,7 +3,7 @@ title: Here are 10 tips for conversion rate optimization
 date: 2022-09-19
 tags:
   - ecommerce
-image: https://minara.net/blog/wp-content/uploads/2019/11/CRO-l%C3%A0-g%C3%AC-C%C3%A1ch-%C4%91%E1%BB%83-c%E1%BA%A3i-thi%E1%BB%87n-t%E1%BB%B7-l%E1%BB%87-chuy%E1%BB%83n-%C4%91%E1%BB%95i-cho-website-Ph%E1%BA%A7n-1-minara.net-2.jpg
+
 comments: true
 ---
 1. **Social proof** is the ultimate persuader. Put tons of it on just about every page of your website. Reviews, case studies, expert endorsements, mentions in publications, everything.

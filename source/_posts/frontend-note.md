@@ -4,7 +4,7 @@ date: 2022-07-05
 tags:
   - note
   - fe
-image: https://clickup.com/blog/wp-content/uploads/2020/01/note-taking.png
+image: https://codepi.xyz/assets/img/frontend-note.jpg
 comments: false
 ---
 * [Resolving duplicate packages in your bundle](https://github.com/darrenscerri/duplicate-package-checker-webpack-plugin#resolving-duplicate-packages-in-your-bundle)

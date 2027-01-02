@@ -1,7 +1,7 @@
 ---
 title: API Pagination Basics
 date: 2024-08-28
-image: https://pbs.twimg.com/media/GWC4hEuawAAt21H?format=png&name=large
+image: https://codepi.xyz/assets/img/api-pagination-basics.jpg
 comments: false
 ---
 Pagination is a technique to divide large datasets into smaller, more manageable chunks that can be retrieved separately. This improves performance and user experience by preventing huge amounts of data from being loaded at once.

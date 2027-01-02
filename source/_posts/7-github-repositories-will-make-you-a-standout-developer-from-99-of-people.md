@@ -1,7 +1,7 @@
 ---
 title: "7 GitHub repositories will make you a standout developer from 99% of people:"
 date: 2022-12-29
-image: https://media.geeksforgeeks.org/wp-content/cdn-uploads/20191120192429/Top-10-Useful-Github-Repos-That-Every-Developer-Should-Follow.png
+image: https://codepi.xyz/assets/img/7-github-repositories-will-make-you-a-standout-developer-from-99-of-people.jpg
 comments: true
 ---
 [33 JavaScript concepts every developer should know.](https://github.com/vasanthk/react-bits)
